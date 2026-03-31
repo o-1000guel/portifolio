@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoológico</title>
+    <style>
+    
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: rgb(175, 186, 206);
+            font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: #3498db; }
+
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        h2 { margin-bottom: 20px; color: #2c3e50; }
+
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card-animal {
+            text-align: center;
+            background: #f9f9f9;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        img {
+            display: block;
+            object-fit: cover;
+            border-radius: 8px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .img-destaque { margin: 0 auto 20px auto; display: block; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Bem-vindo ao Zoológico!</h1>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Início</a></li>
+                    <li><a href="#aves">Aves</a></li>
+                    <li><a href="#repteis">Répteis</a></li>
+                    <li><a href="#mamiferos">Mamíferos</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="sobre">
+            <h2>Sobre o Zoológico</h2>
+            <img src="zoologico.jpg" alt="Zoológico" width="100%" height="300" class="img-destaque">
+            <p><strong>📍 Localização:</strong> Rua dos Animais, 123</p>
+            <p><strong>🏗️ Infraestrutura:</strong> Jardim, Restaurante, Banheiros</p>
+            <p><strong>⏰ Horários:</strong> 09:00 às 17:00</p>
+        </section>
+
+        <section id="aves">
+            <h2>Aves</h2>
+            <div class="galeria">
+                <div class="card-animal">
+                    <img src="arara.jpeg" alt="Arara" width="350" height="250">
+                    <p><strong>Arara</strong><br>Espécie: Azul</p>
+                </div>
+                <div class="card-animal">
+                    <img src="papagaio.jpeg" alt="Papagaio" width="350" height="250">
+                    <p><strong>Papagaio</strong><br>Espécie: Psittacidae</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="repteis">
+            <h2>Répteis</h2>
+            <div class="galeria">
+                <div class="card-animal">
+                    <img src="crocodilo.jpeg" alt="Crocodilo" width="350" height="250">
+                    <p><strong>Crocodilo</strong><br>Espécie: Porosus</p>
+                </div>
+                <div class="card-animal">
+                    <img src="iguana.jpeg" alt="Iguana" width="350" height="250">
+                    <p><strong>Iguana</strong><br>Espécie: Americana</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="mamiferos">
+            <h2>Mamíferos</h2>
+            <div class="galeria">
+                <div class="card-animal">
+                    <img src="leao.jpg" alt="Leão" width="350" height="250">
+                    <p><strong>Leão</strong><br>Espécie: Africano</p>
+                </div>
+                <div class="card-animal">
+                    <img src="zebra.jpeg" alt="Zebra" width="350" height="250">
+                    <p><strong>Zebra</strong><br>Espécie: Burchell</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
